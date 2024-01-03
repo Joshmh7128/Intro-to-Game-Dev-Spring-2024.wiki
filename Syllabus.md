@@ -1,5 +1,4 @@
-Welcome to the Intro-to-Game-Dev-Spring-2024 wiki!
-
+#teaching #syllabus #game-design #game-development 
 # Course Information
 Instructor: Josh Hirshfield
 Contact: jmh10045@gmail.com or Discord / Slack Message
@@ -86,14 +85,17 @@ Creative elaboration on the narrative clone to add an original spin on it.
 ## Week 10: Source Control
 - In-class Critique: Array Game Clones
 - Source Control Basics using Git: How to setup a local repository, make commits, push to a remote site, and revert changes.
-## Week 11: Teaching the Player
-- Lecture: Analysis of how information is conveyed to the player. How can we infer the Game State to the player using layout, structured information, and juicy feedback?
-- Discussion: How we teach the player using tutorials compared to more abstract approached to teacher players how to play. Pros and Cons of each method.
+
+## Week 11: Basics of Collaboration
+- Lecture: How can we become more effective collaborators? Psychological Safety, Goal Setting, Scoping, and Concentric Development
 **DUE: Array Game Clone**
 **ASSIGNED: Final Project (Due Week 15)**
-## Week 12: Basics of Collaboration
-- Lecture: How can we become more effective collaborators? Psychological Safety, Goal Setting, Scoping, and Concentric Development
+
+## Week 12: Teaching the Player
+- Lecture: Analysis of how information is conveyed to the player. How can we infer the Game State to the player using layout, structured information, and juicy feedback?
+- Discussion: How we teach the player using tutorials compared to more abstract approached to teacher players how to play. Pros and Cons of each method.
 - In-class: Check in on team formation and Final Project Progress
+
 ## Week 13: Working on Final Projects
 - In-class: Work time! All week is dedicated to working on your projects. Come in, ask questions, and lets fix any problems you have!
 ## Week 14: Beta Test
