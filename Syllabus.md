@@ -2,7 +2,7 @@
 # Course Information
 Instructor: Josh Hirshfield
 Contact: jmh10045@gmail.com or Discord / Slack Message
-Class Meetings: **Wednesday / Friday, 4:55pm - 740pm**
+Class Meetings: **Wednesday / Friday, 4:55pm - 7:40pm**
 Location: 370 Jay St Room 616, Brooklyn Campus
 
 Office Hours: By Appointment
