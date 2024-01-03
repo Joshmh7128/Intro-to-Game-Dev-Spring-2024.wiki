@@ -1,4 +1,3 @@
-#teaching #syllabus #game-design #game-development 
 # Course Information
 Instructor: Josh Hirshfield
 Contact: jmh10045@gmail.com or Discord / Slack Message
